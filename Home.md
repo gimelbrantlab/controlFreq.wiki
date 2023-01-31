@@ -2,7 +2,7 @@
 
 * `R` (version 3.6.3 was used in the respective paper)
 * `stats` package
-* `devtools` package, to install controlFreq
+* `devtools` package, to install `controlFreq`
 
 ## Definitions
 
