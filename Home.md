@@ -1,6 +1,6 @@
 ## Package prerequisites
 
-* `R` (version 3.6.3 was used in the respective paper)
+* `R` (version 3.6.3 was used in the respective paper, was also tested on v4.2.0)
 * `stats` package
 * `devtools` package, to install `controlFreq`
 
