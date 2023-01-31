@@ -5,11 +5,18 @@
 
 ### Definitions:
 
+**AI (allelic imbalance)**
+
+relative proportion of a fixed allele, frequently determined from "informative" reads that covers distinguishing sites. 
+
 **Allele counts table** 
 
-a table with 2n+1 columns: "ID" and pairs of columns for each sample (2n) with allelic counts (sample1_allele1, sample1_allele2, sample2_allele1, sample2_allele2, ...).
+a table with 2n+1 columns: "ID" and pairs of columns for each sample (2n) with allelic counts (sample1_allele1, sample1_allele2, sample2_allele1, sample2_allele2, ...). For this table creation recommendations, see [fastq2allelictabs](https://github.com/gimelbrantlab/fastq2allelictabs) repository.
 
-For this table creation recommendations, see [fastq2allelictabs](https://github.com/gimelbrantlab/fastq2allelictabs) repository.
+**iQCC**
+
+an overdispersion measure, may be considered as widening coefficient comparative to binomial expectations.
+
 
 ### Usage:
 
