@@ -26,6 +26,8 @@ compute_iQCC_for_selected_samples(df = <allelic-counts-table>,
                                   inf_Q = 1, sup_Q = 1)
 
 ```
+**Returns** a list of iQCC triplets for each sample within selected numbers: lower (`iQCC_included_inAI`), upper (`iQCC_excluded_inAI`) and exact (`iQCC_geom_mean`) estimates.
+
 **Arguments**
 
 **df**	:
@@ -39,4 +41,5 @@ Optional (default=1) Only use the data rows for which inf_Q yields a well-define
 
 **sup_Q** :	
 Optional (default=1) Only use the data rows for which sup_Q yields a well-defined distribution. The default sup_Q=1 does not restrict the input. **The parameter can be used to effectively filter the rows with a low coverage**, e.g. setting sup_Q=30 filters out the data rows with the coverage less than 30.
+
 
