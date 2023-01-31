@@ -1,9 +1,9 @@
-### Package prerequisites
+## Package prerequisites
 
 * `R` (version 3.6.3 was used in the respective paper)
 * `stats` package
 
-### Definitions:
+## Definitions
 
 **AI (allelic imbalance)**
 
@@ -18,7 +18,7 @@ a table with 2n+1 columns: "ID" and pairs of columns for each sample (2n) with a
 an overdispersion measure, may be considered as widening coefficient comparative to binomial expectations.
 
 
-### Usage:
+## Usage
 
 ```
 compute_iQCC_for_selected_samples(df = <allelic-counts-table>, 
