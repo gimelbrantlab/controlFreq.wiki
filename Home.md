@@ -43,4 +43,8 @@ Optional (default=1) Only use the data rows for which inf_Q yields a well-define
 **sup_Q** :	
 Optional (default=1) Only use the data rows for which sup_Q yields a well-defined distribution. The default sup_Q=1 does not restrict the input. **The parameter can be used to effectively filter the rows with a low coverage**, e.g. setting sup_Q=30 filters out the data rows with the coverage less than 30.
 
+## Differential ASE analysis
+
+For CI(AI) estimation and AI differential analysis for two samples, see [Qllelic](https://github.com/gimelbrantlab/Qllelic) repository. Use iQCC values instead of QCCs.
+
 
