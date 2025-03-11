@@ -1,5 +1,5 @@
 ## Detailed usage with examples
-link here
+[Detailed usage with examples](https://github.com/gimelbrantlab/controlFreq/wiki/Detailed-usage-with-examples)
 
 ## Package prerequisites
 
