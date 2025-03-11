@@ -1,3 +1,6 @@
+## Detailed usage with examples
+link here
+
 ## Package prerequisites
 
 * `R` (version 3.6.3 was used in the respective paper)
