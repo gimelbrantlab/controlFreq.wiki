@@ -292,6 +292,11 @@ This example uses a processed allelic count table from the full dataset (located
    The process generates:
    - An allelic imbalance table per sample (each gene compared against the null hypothesis of a.i. = 0.5).
    - A differential allelic imbalance table (comparing two samples).
+   These files have names like *ai_table.tsv. For the example data run, the output files are
+   - example_ase.CE0006419_vs_CE0006653.diff_ai_table.tsv
+   - example_ase.CE0006653.ai_table.tsv
+   - example_ase.CE0006419.ai_table.tsv
+
 
 4. **Interpreting the Results:**  
    Review the output tables. For further details, see related wiki pages:
